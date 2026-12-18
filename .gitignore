@@ -20,3 +20,6 @@ __pycache__/
 .dart_tool/
 bin/
 obj/
+*.gem
+.bundle/
+Gemfile.lock
