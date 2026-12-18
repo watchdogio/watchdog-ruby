@@ -1,12 +1,10 @@
 # Watchdog for Ruby
 
-[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-ruby/releases/tag/v0.1.1)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-ruby/releases/tag/v0.1.1) [![RubyGems v0.1.1](https://img.shields.io/badge/RubyGems-v0.1.1-007a5a)](https://rubygems.org/gems/watchdog-tracker)
 
 Track explicit actions in Ruby with Net::HTTP. Each request has its own connection, so a configured tracker can be shared across threads.
 
 ## Install
-
-[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-ruby/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-ruby/releases/tag/v0.1.1).
 
 Ruby 3.1+. Add the gem with Bundler.
 
